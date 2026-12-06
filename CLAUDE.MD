@@ -6,7 +6,7 @@ Slidev deck for the talk:
 by Giorgio Galassi. Advanced level, 40-min extended slot (25-min cut defined in the vault notes).
 
 ## Source of truth
-- Abstract, run of show, open items: `~/second-brain/drafts/pieces/2026-07-29-validate-http-internals/talk/`
+- Abstract, run of show, open items: `~/Desktop/ggprojects/content/drafts/pieces/2026-07-29-validate-http-internals/talk/`
 - Technical source (pinned to angular/angular v22.1.1): `.../medium/research-brief.md` and `.../medium/source-trace.md`
 - Vault status: `~/second-brain/projects/talk-validate-http/status.md`
 Do not re-derive source claims; cite from the source trace.
